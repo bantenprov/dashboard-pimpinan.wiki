@@ -1,3 +1,3 @@
-[//]: # TODO:
-[//]: # Lengkapi daftar isi:
-[//]: # 
+[//]: # (TODO:)
+[//]: # (Lengkapi daftar isi:)
+[//]: # (embedd cover image disini)
