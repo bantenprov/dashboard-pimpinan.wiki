@@ -1,1 +1,10 @@
-[//]: # (embedd cover image disini)
+## 1. PENDAHULUAN
+
+### 1.1 Latar Belakang
+Pembangunan Sistem informasi / aplikasi / website saat ini yang berlangsung di lingkungan Pemerintah Provinsi Banten seakan – akan berjalan sendiri – sendiri.
+Meskipun sudah ada Peraturan Gubernur No. 35 Tahun 2008 dan Peraturan Gubernur No. 80, belum menjadikan panduan dalam mengembangkan sistem informasi / aplikasi tersebut.
+Agar unsur pimpinan pada tiap-tiap tingkatan dapat mengetahui aktifitas kegiatan di lingkungan masing – masing, maka diperlukan adanya suatu fasilitas yang dapat memberikan informasi secara cepat sesuai dengan sistem informasi / aplikasi yang digunakan.
+Mengingat banyaknya sistem informasi / aplikasi yang dipergunakan di lingkungan Pemerintah Provinsi Banten, maka dipandang perlu adanya yang mengumpulkan data / informasi untuk pimpinan tersebut pada suatu sistem informasi terpusat agar unsur pimpinan tidak perlu berpindah – pindah aplikasi.
+Perkembangan dunia komputer yang semakin kompleks mendorong setiap individu atau kelompok mau tidak mau harus menerapkannya dalam segala aktivitas. Disadari atau tidak setiap sistem yang ada seakan kurang lengkap ketika masih menggunakan model ataupun pengelolaan secara manual, disamping sangat banyak energi dan sumber daya yang akan terbuang, baik dari segi finansial yang tentunya menjadikan biaya lebih tinggi, maupun dari segi waktu yang akan memakan waktu lebih banyak.
+Dengan demikian, ukuran perkembangan Pemerintahan banyak diukur dari penerapan teknologi informasi yang digunakan dan bukan dari skala ukuran lain seperti  besarnya gedung Pemerintahan yang dimiliki. Kebutuhan akan teknologi informasi sangat berhubungan dengan peran Pemerintahan sebagai kekuatan untuk kemajuan suatu daerahnya.
+Sistem informasi diatas terbatas pada unsur pimpinan yang mana hanya dapat diakses dengan identifikasi / otentikasi.
