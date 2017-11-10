@@ -113,20 +113,22 @@ Sistem yang telah selesai dibuat akan diuji coba menggunakan data test sebelum s
 ### 3.4 Hasil
 Berikut ini adalah hasil eksekusi sistem informasi Dashboard
 #### 3.4.1 Struktur Menu Dashboard Pimpinan
-[![Struktur Menu Dashboard Pimpinan](http://img.bangunbanten.com/dashboard/dashboard-pimpinan.jpg)](http://img.bangunbanten.com/dashboard/dashboard-pimpinan.jpg)
+[![Struktur Menu Dashboard Pimpinan](http://img.bangunbanten.com/dashboard/dashboard-struktur-menu-pimpinan.jpeg)](http://img.bangunbanten.com/dashboard/dashboard-struktur-menu-pimpinan.jpeg)
 #### 3.4.2 Layout Tampilan Depan
-[![ Layout Tampilan Depan](http://img.bangunbanten.com/dashboard/jpg/layout-dashboard.jpg)](http://img.bangunbanten.com/dashboard/jpg/layout-dashboard.jpg)
+[![ Layout Tampilan Depan](http://img.bangunbanten.com/dashboard/layout-dashboard-awal.jpg)](http://img.bangunbanten.com/dashboard/layout-dashboard-awal.jpg)
 #### 3.4.3 Layout Tampilan Login
-[![ Layout Tampilan Login](http://img.bangunbanten.com/dashboard/jpg/dashboard-awal-login.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-awal-login.jpg)
-#### 3.4.4 Layout Tampilan Admin
-[![ Layout Tampilan Admin](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-admin.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-admin.jpg)
-#### 3.4.5 Layout Tampilan Gubernur
-[![ Layout Tampilan Gubernur](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-gubernur.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-gubernur.jpg)
-#### 3.4.6 Layout Dashboard Kependudukan
+[![ Layout Tampilan Login](http://img.bangunbanten.com/dashboard/dashboard-awal-login.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-awal-login.jpg)
+#### 3.4.4 Layout Tampilan Super Admin
+[![ Layout Tampilan Admin](http://img.bangunbanten.com/dashboard/dashboard-super-admin.jpg)](http://img.bangunbanten.com/dashboard/dashboard-super-admin.jpg.jpg)
+#### 3.4.5 Layout Tampilan Admin
+[![ Layout Tampilan Admin](http://img.bangunbanten.com/dashboard/dashboard-admin.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-admin.jpg)
+#### 3.4.6 Layout Tampilan Gubernur
+[![ Layout Tampilan Gubernur](http://img.bangunbanten.com/dashboard/dashboard-gubernur.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-tampilan-gubernur.jpg)
+#### 3.4.7 Layout Dashboard Kependudukan
 [![ Layout Dashboard Kependudukan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependudukan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependudukan.jpg)
-#### 3.4.7 Layout Dashboard Kepegawaian
+#### 3.4.8 Layout Dashboard Kepegawaian
 [![ Layout Dashboard Kepegawaian](http://img.bangunbanten.com/dashboard/jpg/dashboard-kepegawaian.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kepegawaian.jpg)
-#### 3.4.8 Layout Dashboard Kesehatan
+#### 3.4.9 Layout Dashboard Kesehatan
 [![ Layout Dashboard Kesehatan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)
-#### 3.4.9 Layout Dashboard Kependidikan
+#### 3.4.10 Layout Dashboard Kependidikan
 [![ Layout Dashboard Kependidikan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependidikan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependidikan.jpg)
