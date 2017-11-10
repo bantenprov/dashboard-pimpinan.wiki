@@ -128,7 +128,7 @@ Berikut ini adalah hasil eksekusi sistem informasi Dashboard
 [![ Layout Dashboard Kependudukan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependudukan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependudukan.jpg)
 #### 3.4.8 Layout Dashboard Kepegawaian
 [![ Layout Dashboard Kepegawaian](http://img.bangunbanten.com/dashboard/jpg/dashboard-kepegawaian.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kepegawaian.jpg)
-#### 3.4.9 Layout Dashboard Kesehatan
-[![ Layout Dashboard Kesehatan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)
-#### 3.4.10 Layout Dashboard Kependidikan
+#### 3.4.9 Layout Dashboard Kependidikan
 [![ Layout Dashboard Kependidikan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependidikan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kependidikan.jpg)
+#### 3.4.10 Layout Dashboard Kesehatan
+[![ Layout Dashboard Kesehatan](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)](http://img.bangunbanten.com/dashboard/jpg/dashboard-kesehatan.jpg)
