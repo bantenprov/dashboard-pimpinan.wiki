@@ -36,4 +36,4 @@
 
 3.4 Hasil
 
-**4. PENUTUP**
+**4. [PENUTUP](https://github.com/bantenprov/dashboard-pimpinan/wiki/08.-Penutup)**
