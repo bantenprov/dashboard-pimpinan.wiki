@@ -2,7 +2,7 @@
 
 **Halaman Judul**
 
-**Abstrak** 
+**[Abstrak](https://github.com/bantenprov/dashboard-pimpinan/wiki/03-Abstrak)** 
 
 **Daftar Isi**
 
