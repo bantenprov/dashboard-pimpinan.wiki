@@ -26,7 +26,7 @@
 
 2.2 Metode Pengumpulan Data
 
-**3. HASIL PEMBAHASAN**
+**3. [HASIL PEMBAHASAN](https://github.com/bantenprov/dashboard-pimpinan/wiki/07.-Hasil-Pembahasan)**
 
 3.1 Perencanaan Aplikasi
 
