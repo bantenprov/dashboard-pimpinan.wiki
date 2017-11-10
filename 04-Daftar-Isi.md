@@ -20,7 +20,7 @@
 
 1.6 Waktu dan Jadwal Pelaksanaan dan Lokasi Kegiatan
 
-**2. METODE PENELITIAN**
+**2. [METODE PENELITIAN](https://github.com/bantenprov/dashboard-pimpinan/wiki/06.-Metode-Penelitian)**
 
 2.1 Metode Yang digunakan
 
